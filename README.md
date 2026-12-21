@@ -1,10 +1,3 @@
-<h1 align="center">
-  $${\color{#4A90E2}Hi!} \space {\color{#2A9D8F}Bonjour!} \space {\color{#F4A261}¡Hola!}$$
-  <br>
-  I'm Agatha 👋</a>
-
-</h1>
-
 # About Me:
 I'm a master student in **Data Science** at EPFL, after a bachelor's in **Mathematics** from the same university. 
 During my studies, I have been the president of 
